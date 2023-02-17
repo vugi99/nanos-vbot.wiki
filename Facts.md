@@ -4,5 +4,5 @@
 * Character:GetPlayer() returns the bot possessing the character too
 * Player.GetPairs() returns the Player.GetAll() table along with the bots
 * Player.GetAll() returns the Player.GetAll() table along with the bots
-* When Calling a remote Event or Broadcasting a remote event to a bot, an Event with event_name = "BOT_" .. event_name and with bot, ... params will be called
+* When Calling a remote Event or Broadcasting a remote event to a bot, an Event with event_name = "BOT_" .. event_name and with bot, ... params will be called serverside
 * Bots creation is synced and bots that are there will be passed on player join
