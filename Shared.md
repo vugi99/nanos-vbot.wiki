@@ -27,6 +27,13 @@
 ### GetBotFromBotID(bot_id)
 ### GetBotFromNanosBotID(bot_nanos_id)
 
+## Events
+### VBot.Subscribe("Spawn", function(bot) end)
+### VBot.Subscribe("Destroy", function(bot) end)
+### VBot.Subscribe("ValueChange", function(bot, key, value) end)
+### VBot.Subscribe("Possess", function(bot, char) end)
+### VBot.Subscribe("UnPossess", function(bot, char) end)
+
 ## Useless Methods
 ### VBot:StartCameraFade()
 ### VBot:SetManualCameraFade()
