@@ -1,1 +1,1 @@
-Welcome to the nanos-vbot wiki!
+[Facts](https://github.com/vugi99/nanos-vbot/wiki/facts)
