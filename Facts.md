@@ -6,3 +6,5 @@
 * Player.GetAll() returns the Player.GetAll() table along with the bots
 * When Calling a remote Event or Broadcasting a remote event to a bot, an Event with event_name = "BOT_" .. event_name and with bot, ... params will be called serverside (Subscribe with Events.Subscribe to catch it)
 * Bots creation is synced and bots that are there will be passed on player join
+
+### To check if a player is a bot : if ply.BOT then print("This player is a bot") end
