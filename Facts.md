@@ -1,5 +1,5 @@
 ### Here's some behaviors of this package
-* VBot instances can be passed through Remote Events and Events
+* VBot instances can be passed through Remote Events and Events BUT LOOSE THEIR METATABLE, YOU NEED TO CALL setmetatable(arg, VBot.prototype) to put it again, or find the bot again in the list using its ID in the table
 * Bots are destroyed on package reload all
 * Character:GetPlayer() returns the bot possessing the character too
 * Player.GetPairs() returns the Player.GetAll() table along with the bots
